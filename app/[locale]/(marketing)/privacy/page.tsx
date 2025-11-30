@@ -26,16 +26,16 @@ export default function PrivacyPage() {
         <h1 className="text-4xl font-bold mb-8">Privacy Policy</h1>
         
         <p className="text-muted-foreground mb-8">
-          Effective Date: [Date]
+          Effective Date: January 1, 2025
         </p>
 
         <section className="mb-8">
           <h2 className="text-2xl font-semibold mb-4">1. Introduction</h2>
           <p>
-            [Your Company Name] ("[Company]", "we", "our", or "us") is committed to protecting your privacy. This Privacy Policy explains how we collect, use, disclose, and safeguard your information when you visit our website and use our services.
+            abb.ai ("abb.ai", "we", "our", or "us") is committed to protecting your privacy. This Privacy Policy explains how we collect, use, disclose, and safeguard your information when you visit our website at https://abb.ai and use our AI-powered video generation services.
           </p>
           <p>
-            Please read this privacy policy carefully. If you do not agree with the terms of this privacy policy, please do not access the site.
+            Please read this privacy policy carefully. If you do not agree with the terms of this privacy policy, please do not access the site or use our services.
           </p>
         </section>
 
@@ -47,8 +47,10 @@ export default function PrivacyPage() {
           <ul className="list-disc pl-6 space-y-2">
             <li>Name and contact information (email address, phone number)</li>
             <li>Account credentials (username, password)</li>
-            <li>Payment information (processed through secure third-party providers)</li>
+            <li>Payment information (processed through secure third-party payment providers such as Creem, PayPal, and credit card processors - we do not store full payment card details)</li>
             <li>Profile information (avatar, preferences)</li>
+            <li>Video generation prompts and preferences</li>
+            <li>Credit purchase and usage history</li>
             <li>Communications with us (support tickets, emails)</li>
           </ul>
 
@@ -94,11 +96,12 @@ export default function PrivacyPage() {
           <h3 className="text-xl font-semibold mb-3">With Service Providers</h3>
           <p>We share information with third-party vendors who perform services on our behalf, such as:</p>
           <ul className="list-disc pl-6 space-y-2">
-            <li>Payment processors (Creem, PayPal)</li>
-            <li>Cloud hosting providers</li>
-            <li>Analytics services</li>
-            <li>Customer support tools</li>
-            <li>Email service providers</li>
+            <li>Payment processors (Creem, PayPal, credit card processors) - for processing credit purchases and payments</li>
+            <li>Cloud hosting providers - for storing and processing video generation requests</li>
+            <li>AI service providers - for video generation capabilities</li>
+            <li>Analytics services - for understanding service usage and improving our platform</li>
+            <li>Customer support tools - for responding to your inquiries</li>
+            <li>Email service providers - for sending account and service notifications</li>
           </ul>
 
           <h3 className="text-xl font-semibold mb-3 mt-4">For Legal Purposes</h3>
@@ -240,13 +243,12 @@ export default function PrivacyPage() {
             If you have any questions or concerns about this Privacy Policy or our data practices, please contact us at:
           </p>
           <ul className="list-none space-y-2 mt-4">
-            <li>Email: [Privacy Email]</li>
-            <li>Support: [Support Email]</li>
-            <li>Website: [Your Website]</li>
-            <li>Address: [Your Address]</li>
+            <li><strong>Email:</strong> support@abb.ai</li>
+            <li><strong>Privacy Inquiries:</strong> privacy@abb.ai</li>
+            <li><strong>Website:</strong> https://abb.ai</li>
           </ul>
           <p className="mt-4">
-            For data protection inquiries, you may also contact our Data Protection Officer at: [DPO Email]
+            For data protection inquiries, you may contact us at privacy@abb.ai. We will respond to your inquiry within 30 days.
           </p>
         </section>
       </div>

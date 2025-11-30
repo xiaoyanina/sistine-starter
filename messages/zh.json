@@ -1,9 +1,9 @@
 {
   "common": {
     "brand": {
-      "name": "SISTINE",
-      "tagline": "Sistine AI & Sistine Labs",
-      "copyright": "版权所有 © 2025 Sistine AI & Sistine Labs",
+      "name": "ABB",
+      "tagline": "abb.ai - AI 视频生成平台",
+      "copyright": "版权所有 © 2025 abb.ai",
       "allRightsReserved": "保留所有权利"
     },
     "actions": {
@@ -62,18 +62,26 @@
     }
   },
   "hero": {
-    "badge": "⚡ 专为 Vibe Coding 打造的首款入门套件",
-    "title": "通过 Vibe Coding 将您的 AI SaaS 产品投入生产",
-    "description": "不懂编程？没问题。Sistine 加上 AI 编程助手，让您的 SaaS 创意在数小时内上线。您只需描述您的想法，即可交付用户真正喜爱的产品。",
+    "badge": "⚡ AI 驱动的视频内容生成平台",
+    "title": "用自然语言生成精准的视频内容",
+    "description": "支持用户通过自然语言生成精准的视频内容。只需描述您的想法，abb.ai 即可为您创作出高质量的视频作品。",
     "cta": {
-      "primary": "查看文档",
-      "secondary": "获取代码"
+      "primary": "立即体验",
+      "secondary": "了解更多"
     }
   },
   "features": {
-    "title": "Vibe Coding 成功所需的一切功能",
-    "subtitle": "告别在样板代码上浪费时间。专注于描述您的独特功能，Sistine 会为您处理好底层基础。借助 AI 加速产品交付。",
+    "title": "核心亮点",
+    "subtitle": "abb.ai 致力于为您提供最精准、最高质量的视频内容生成体验",
     "items": {
+      "preciseRequirement": {
+        "title": "精准还原需求",
+        "description": "深度理解您的自然语言描述，精准捕捉每一个细节要求，确保生成的视频内容完全符合您的预期。"
+      },
+      "qualityLeading": {
+        "title": "质量领先",
+        "description": "采用先进的 AI 技术，生成高质量的视频内容，画面清晰、流畅自然，满足专业级内容创作需求。"
+      },
       "aiOptimized": {
         "title": "为 AI 辅助开发而生",
         "description": "为 Cursor、Windsurf 和 Claude Code 等工具完美结构化。每个文件、每个组件都经过优化，便于 AI 理解和修改。"
@@ -81,21 +89,13 @@
       "zeroPipeline": {
         "title": "从零到生产的完整流程",
         "description": "身份验证、支付、数据库、部署——一切均已配置完毕。只需向您的 AI 助手发出指令，即可见证您的 SaaS 产品诞生。"
-      },
-      "nonTechnical": {
-        "title": "对非技术背景的创始人友好",
-        "description": "分不清 React 和 Rails？没关系。只要您能清晰地描述您的想法，就能成功交付一款 SaaS 产品。"
-      },
-      "productionGrade": {
-        "title": "从第一天起即达生产级别",
-        "description": "支持真实用户、真实支付、真实规模。基于 Next.js、PostgreSQL 和 Creem 构建——与价值数十亿美元公司使用的技术栈一致。"
       }
     }
   },
   "pricing": {
     "title": "定价方案",
     "subtitle": "简单透明的定价，随您的业务一同扩展",
-    "description": "这个定价模块由 Sistine Starter 构建。内置 Creem 订阅、使用量跟踪和计费门户。免费开始，按需升级获得更强大的功能。",
+    "description": "abb.ai 提供简单透明的定价方案。内置订阅、使用量跟踪和计费门户。免费开始，按需升级获得更强大的功能。",
     "billing": {
       "monthly": "按月计费",
       "yearly": "按年计费"
@@ -215,11 +215,11 @@
   },
   "testimonials": {
     "title": "来自 Vibe Coders 的成功故事",
-    "subtitle": "真实开发者与非技术背景创始人分享他们使用 Sistine 和 Vibe Coding 构建 AI SaaS 产品的经验。",
+    "subtitle": "真实用户分享他们使用 abb.ai 生成高质量视频内容的体验。",
     "items": [
       {
         "name": "Manu Arora",
-        "quote": "我不是开发者，我是营销人员。但我使用 Sistine + Cursor 在 3 天内发布了我的 AI SaaS。现在每月收入 5000 美元。",
+        "quote": "abb.ai 让我的视频创作效率提升了 10 倍。只需简单描述，就能生成专业级的视频内容。",
         "designation": "营销经理转型创始人"
       },
       {
@@ -229,17 +229,17 @@
       },
       {
         "name": "Alice Johnson",
-        "quote": "从想法到每月 1 万美元收入只用了 2 个月。全靠感觉，无需编码。Sistine 让我能与有资金支持的创业公司竞争。",
+        "quote": "abb.ai 精准还原了我的每一个需求，生成的视频质量超出预期。这是我用过最好的 AI 视频生成工具。",
         "designation": "连续创业者"
       },
       {
         "name": "Bob Smith",
-        "quote": "仅在本季度就构建并发布了 3 个不同的 AI SaaS 产品。使用 Sistine 进行 Vibe Coding 是我的秘密武器。",
+        "quote": "abb.ai 的质量确实领先。无论是画面清晰度还是内容精准度，都达到了专业水准。",
         "designation": "独立黑客"
       },
       {
         "name": "Cathy Lee",
-        "quote": "我用普通英语向 Claude Code 描述功能。Sistine 处理其他一切。发布从未如此快速。",
+        "quote": "用自然语言描述需求，abb.ai 就能精准理解并生成对应的视频。操作简单，效果惊艳。",
         "designation": "产品经理"
       },
       {
@@ -334,7 +334,7 @@
   },
   "cta": {
     "title": "准备好交付您的 AI SaaS 产品了吗？",
-    "description": "加入数百名开发者的行列，他们已经通过 Sistine 和 Vibe Coding 成功发布了自己的 SaaS 产品。",
+    "description": "加入数千名用户的行列，他们正在使用 abb.ai 创作高质量的视频内容。",
     "button": "获取代码"
   },
   "auth": {
@@ -420,7 +420,7 @@
   },
   "demo": {
     "badge": "先试后买",
-    "title": "体验 Sistine AI",
+      "title": "体验 abb.ai",
     "description": "无需注册即可测试我们强大的 AI 功能。获得 3 次免费试用机会，探索我们的能力。",
     "limitReached": "您已达到演示限制。立即注册以继续使用完整功能的 AI 工具！",
     "signUpNow": "立即注册",
@@ -735,7 +735,7 @@
     "title": "仪表盘",
     "welcome": "欢迎回来",
     "welcomeBonus": {
-      "title": "🎉 欢迎加入 Sistine!",
+      "title": "🎉 欢迎加入 abb.ai!",
       "message": "恭喜您成功注册！我们已为您的账户赠送 300 积分新人礼包。",
       "description": "这些积分可用于体验我们的 AI 对话、图像生成、视频生成等功能。",
       "ctaButton": "立即体验",
@@ -892,8 +892,8 @@
     "subtitle": "我们很乐意倾听您的声音。给我们发送消息，我们会尽快回复。",
     "description": "请联系我们，我们会以光速回复您。",
     "testimonial": {
-      "title": "Sistine AI 被数千名用户使用",
-      "description": "在众多 AI 应用中，Sistine AI 以其顶级的 AI 能力脱颖而出。"
+      "title": "abb.ai 被数千名用户使用",
+      "description": "在众多 AI 视频生成应用中，abb.ai 以其精准还原需求和质量领先的优势脱颖而出。"
     },
     "form": {
       "nameLabel": "姓名",
@@ -962,7 +962,7 @@
     ]
   },
   "footer": {
-    "tagline": "利用 AI 的力量，将您的 SaaS 创意转化为现实。",
+    "tagline": "用自然语言生成精准的视频内容，让创意轻松实现。",
     "product": {
       "title": "产品",
       "features": "功能",

@@ -26,261 +26,207 @@ export default function RefundPage() {
         <h1 className="text-4xl font-bold mb-8">Refund Policy</h1>
         
         <p className="text-muted-foreground mb-8">
-          Effective Date: [Date]
+          Effective Date: January 1, 2025
         </p>
 
         <section className="mb-8">
           <h2 className="text-2xl font-semibold mb-4">1. Overview</h2>
           <p>
-            At [Your Company Name], we strive to ensure customer satisfaction with our products and services. This Refund Policy outlines the conditions under which you may request a refund and the process for doing so.
+            At abb.ai, we are committed to providing reliable and high-quality video generation services. This Refund Policy outlines the very limited circumstances under which refunds may be granted.
           </p>
-          <p>
-            We believe in the quality of our service and want you to be completely satisfied with your purchase. If you're not satisfied, we're here to help.
+          <p className="mt-4">
+            <strong>Important:</strong> Due to the digital nature of our service (credit-based video generation), refunds are only available in cases where our service experiences a critical system failure that prevents you from using the service you have paid for.
           </p>
         </section>
 
         <section className="mb-8">
           <h2 className="text-2xl font-semibold mb-4">2. Refund Eligibility</h2>
           
-          <h3 className="text-xl font-semibold mb-3">Full Refunds Are Available For:</h3>
-          <ul className="list-disc pl-6 space-y-2">
-            <li><strong>Technical Issues:</strong> Service failures preventing access or use of core features</li>
-            <li><strong>Billing Errors:</strong> Duplicate charges, incorrect amounts, or unauthorized transactions</li>
-            <li><strong>Non-Delivery:</strong> Failure to provide purchased services or products</li>
-            <li><strong>Misrepresentation:</strong> Service significantly different from advertised capabilities</li>
-            <li><strong>Account Issues:</strong> Extended inability to access your paid account (&gt;48 hours)</li>
-            <li><strong>Pre-Launch Purchases:</strong> Cancellations before service activation</li>
-          </ul>
-
-          <h3 className="text-xl font-semibold mb-3 mt-4">Partial Refunds May Be Considered For:</h3>
-          <ul className="list-disc pl-6 space-y-2">
-            <li>Service interruptions or degraded performance</li>
-            <li>Features temporarily unavailable</li>
-            <li>Quality issues not meeting reasonable expectations</li>
-            <li>Partial month of unused subscription service</li>
-          </ul>
-
-          <h3 className="text-xl font-semibold mb-3 mt-4">Refunds Are NOT Available For:</h3>
-          <ul className="list-disc pl-6 space-y-2">
-            <li><strong>Change of Mind:</strong> Simply deciding you no longer want the service</li>
-            <li><strong>Used Services:</strong> Credits, tokens, or resources already consumed</li>
-            <li><strong>User Error:</strong> Mistakes in usage or misunderstanding of features</li>
-            <li><strong>External Factors:</strong> Issues with third-party integrations or services</li>
-            <li><strong>Terms Violations:</strong> Account suspension due to Terms of Service violations</li>
-            <li><strong>Late Requests:</strong> Refund requests beyond the specified timeframe</li>
-            <li><strong>Custom Work:</strong> Completed custom development or consulting services</li>
-            <li><strong>Downloaded Content:</strong> Digital products already downloaded or accessed</li>
-          </ul>
-        </section>
-
-        <section className="mb-8">
-          <h2 className="text-2xl font-semibold mb-4">3. Refund Request Timeframe</h2>
-          
-          <h3 className="text-xl font-semibold mb-3">Standard Products and Services:</h3>
-          <ul className="list-disc pl-6 space-y-2">
-            <li><strong>One-time purchases:</strong> Within 30 days of purchase</li>
-            <li><strong>Subscriptions:</strong> Within 14 days of renewal</li>
-            <li><strong>Annual plans:</strong> Within 30 days of purchase</li>
-            <li><strong>Digital downloads:</strong> Within 7 days if not accessed</li>
-          </ul>
-
-          <h3 className="text-xl font-semibold mb-3 mt-4">Special Circumstances:</h3>
-          <p>
-            Extended timeframes may apply for:
+          <p className="mb-4">
+            <strong>Refunds are ONLY available in the following circumstances:</strong>
           </p>
+          
+          <h3 className="text-xl font-semibold mb-3">Service Failure / System Crash</h3>
+          <p className="mb-3">
+            We will provide a refund if our service experiences a critical system failure that:
+          </p>
+          <ul className="list-disc pl-6 space-y-2 mb-6">
+            <li><strong>Prevents access to the platform:</strong> Complete inability to access your account or the abb.ai platform for more than 48 consecutive hours due to our system failure</li>
+            <li><strong>Prevents credit delivery:</strong> Payment was successfully processed but credits were not added to your account due to a system error on our end, and the issue cannot be resolved within 72 hours</li>
+            <li><strong>Prevents video generation:</strong> Complete inability to generate videos due to a system-wide service crash that lasts more than 48 consecutive hours, and you have unused credits in your account</li>
+            <li><strong>Data loss:</strong> Loss of your account data, purchased credits, or generated content due to a system failure on our end</li>
+          </ul>
+
+          <div className="p-4 bg-yellow-50 dark:bg-yellow-900/20 border border-yellow-200 dark:border-yellow-800 rounded-lg mb-6">
+            <p className="font-semibold mb-2">What constitutes a "service crash"?</p>
+            <p>
+              A service crash is defined as a complete system failure on abb.ai's infrastructure that prevents all users from accessing core functionality. This does not include temporary slowdowns, partial outages affecting only some features, or issues caused by third-party services.
+            </p>
+          </div>
+        </section>
+
+        <section className="mb-8">
+          <h2 className="text-2xl font-semibold mb-4">3. Refunds Are NOT Available For</h2>
+          
+          <p className="mb-4">
+            The following situations do NOT qualify for refunds:
+          </p>
+          
           <ul className="list-disc pl-6 space-y-2">
-            <li>Service outages lasting more than 72 hours</li>
-            <li>Documented billing errors</li>
-            <li>Legal requirements in your jurisdiction</li>
+            <li><strong>Used Credits:</strong> Any credits that have been consumed to generate videos cannot be refunded, regardless of the outcome</li>
+            <li><strong>Dissatisfaction with Results:</strong> If you are not satisfied with the quality, content, or style of generated videos</li>
+            <li><strong>Change of Mind:</strong> Simply deciding you no longer want to use the service</li>
+            <li><strong>User Error:</strong> Mistakes in usage, misunderstanding of features, or incorrect input parameters</li>
+            <li><strong>Network Issues:</strong> Problems with your internet connection, device, or local network that prevent you from accessing the service</li>
+            <li><strong>Third-Party Issues:</strong> Problems with payment processors, browsers, or other third-party services</li>
+            <li><strong>Temporary Service Interruptions:</strong> Brief outages, maintenance periods, or temporary slowdowns that do not exceed 48 consecutive hours</li>
+            <li><strong>Partial Service Outages:</strong> Issues affecting only certain features while core functionality remains available</li>
+            <li><strong>Account Suspension:</strong> Suspension or termination of your account due to violation of our Terms of Service</li>
+            <li><strong>Expired Credits:</strong> Credits that have expired according to our credit expiration policy</li>
+            <li><strong>Promotional Credits:</strong> Free credits provided as part of promotions, trials, or bonuses</li>
+            <li><strong>Subscription Cancellations:</strong> Cancelling a subscription does not entitle you to a refund for the current billing period</li>
           </ul>
         </section>
 
         <section className="mb-8">
-          <h2 className="text-2xl font-semibold mb-4">4. How to Request a Refund</h2>
+          <h2 className="text-2xl font-semibold mb-4">4. Credit System and Refunds</h2>
+          
+          <p className="mb-4">
+            abb.ai operates on a credit-based system:
+          </p>
+          
+          <ul className="list-disc pl-6 space-y-2 mb-4">
+            <li>When you make a purchase, you receive credits in your account</li>
+            <li>Credits are consumed when you generate videos</li>
+            <li>Once credits are consumed, they cannot be refunded</li>
+            <li>Unused credits may be eligible for refund only in cases of service failure (see Section 2)</li>
+          </ul>
+
+          <p className="mt-4">
+            <strong>Refund Amount Calculation:</strong> If a refund is approved due to service failure, we will refund:
+          </p>
+          <ul className="list-disc pl-6 space-y-2 mt-2">
+            <li>The full purchase amount if credits were never delivered to your account</li>
+            <li>The pro-rated amount for unused credits if the service failure prevented you from using them</li>
+            <li>No refund for credits that were successfully used to generate videos, even if the service later experienced issues</li>
+          </ul>
+        </section>
+
+        <section className="mb-8">
+          <h2 className="text-2xl font-semibold mb-4">5. How to Request a Refund</h2>
+          
+          <p className="mb-4">
+            If you believe you qualify for a refund under our strict policy, please follow these steps:
+          </p>
           
           <h3 className="text-xl font-semibold mb-3">Step 1: Contact Support</h3>
-          <p>
-            Send an email to [Support Email] with the following information:
+          <p className="mb-3">
+            Send an email to support@abb.ai with the subject line "Refund Request - Service Failure" and include:
           </p>
-          <ul className="list-disc pl-6 space-y-2">
+          <ul className="list-disc pl-6 space-y-2 mb-4">
             <li>Your account email address</li>
-            <li>Order number or transaction ID</li>
-            <li>Date of purchase</li>
-            <li>Detailed reason for refund request</li>
-            <li>Any relevant screenshots or documentation</li>
+            <li>Order number or transaction ID from your purchase</li>
+            <li>Date and time of purchase</li>
+            <li>Detailed description of the service failure, including:
+              <ul className="list-circle pl-6 mt-2 space-y-1">
+                <li>Specific dates and times when the service was unavailable</li>
+                <li>Screenshots or error messages showing the system failure</li>
+                <li>Any error codes or messages you received</li>
+                <li>Evidence that the issue was on abb.ai's side, not your network or device</li>
+              </ul>
+            </li>
+            <li>Number of unused credits in your account (if applicable)</li>
+            <li>Any other relevant documentation</li>
           </ul>
 
           <h3 className="text-xl font-semibold mb-3 mt-4">Step 2: Review Process</h3>
-          <p>
+          <p className="mb-3">
             Our support team will:
           </p>
-          <ul className="list-disc pl-6 space-y-2">
-            <li>Acknowledge your request within 1-2 business days</li>
-            <li>Review your eligibility based on this policy</li>
-            <li>Request additional information if needed</li>
-            <li>Attempt to resolve issues before processing refund</li>
+          <ul className="list-disc pl-6 space-y-2 mb-4">
+            <li>Acknowledge your request within 2 business days</li>
+            <li>Investigate the reported service failure using our system logs</li>
+            <li>Verify that the issue was a system-wide failure on our end</li>
+            <li>Confirm your account status and unused credit balance</li>
+            <li>Make a decision within 5-7 business days</li>
           </ul>
 
-          <h3 className="text-xl font-semibold mb-3 mt-4">Step 3: Resolution</h3>
-          <p>
-            Once approved, refunds are processed as follows:
+          <h3 className="text-xl font-semibold mb-3 mt-4">Step 3: Refund Processing</h3>
+          <p className="mb-3">
+            If your refund is approved:
           </p>
           <ul className="list-disc pl-6 space-y-2">
-            <li>Decision communicated within 5 business days</li>
-            <li>Refunds issued to original payment method</li>
-            <li>Processing time: 5-10 business days</li>
-            <li>Bank processing may add 3-5 additional days</li>
+            <li>You will receive email confirmation of the approval</li>
+            <li>Refunds will be issued to your original payment method</li>
+            <li>Processing time: 5-10 business days after approval</li>
+            <li>Bank or payment processor may add 3-5 additional business days</li>
+            <li>Any unused credits will be removed from your account upon refund</li>
           </ul>
         </section>
 
         <section className="mb-8">
-          <h2 className="text-2xl font-semibold mb-4">5. Refund Methods</h2>
+          <h2 className="text-2xl font-semibold mb-4">6. Refund Methods</h2>
           
-          <h3 className="text-xl font-semibold mb-3">Original Payment Method</h3>
-          <p>
-            Refunds are typically issued to the original payment method:
+          <p className="mb-4">
+            Approved refunds will be processed to your original payment method:
           </p>
+          
           <ul className="list-disc pl-6 space-y-2">
-            <li><strong>Credit/Debit Cards:</strong> 5-10 business days</li>
+            <li><strong>Credit/Debit Cards:</strong> 5-10 business days to appear on your statement</li>
             <li><strong>PayPal:</strong> 3-5 business days</li>
-            <li><strong>Bank Transfer:</strong> 5-7 business days</li>
-            <li><strong>Cryptocurrency:</strong> Not refundable due to transaction nature</li>
+            <li><strong>Other Payment Methods:</strong> Processing times vary by provider</li>
           </ul>
 
-          <h3 className="text-xl font-semibold mb-3 mt-4">Alternative Options</h3>
-          <p>
-            In certain cases, we may offer:
+          <p className="mt-4 text-sm text-muted-foreground">
+            Note: We cannot process refunds to a different payment method than the one used for the original purchase.
           </p>
-          <ul className="list-disc pl-6 space-y-2">
-            <li>Account credits for future use</li>
-            <li>Service extensions or upgrades</li>
-            <li>Transfer to different products/services</li>
-            <li>Charitable donation of refund amount</li>
-          </ul>
-        </section>
-
-        <section className="mb-8">
-          <h2 className="text-2xl font-semibold mb-4">6. Subscription Cancellations</h2>
-          
-          <h3 className="text-xl font-semibold mb-3">Cancellation vs. Refund</h3>
-          <p>
-            Cancelling a subscription is different from requesting a refund:
-          </p>
-          <ul className="list-disc pl-6 space-y-2">
-            <li><strong>Cancellation:</strong> Stops future charges, service continues until end of billing period</li>
-            <li><strong>Refund:</strong> Returns payment for unused or unsatisfactory service</li>
-          </ul>
-
-          <h3 className="text-xl font-semibold mb-3 mt-4">Pro-Rated Refunds</h3>
-          <p>
-            For eligible subscription refunds:
-          </p>
-          <ul className="list-disc pl-6 space-y-2">
-            <li>Annual plans: Pro-rated for unused months</li>
-            <li>Monthly plans: Generally no pro-rating</li>
-            <li>Usage-based plans: Refund for unused credits only</li>
-          </ul>
         </section>
 
         <section className="mb-8">
           <h2 className="text-2xl font-semibold mb-4">7. Dispute Resolution</h2>
           
-          <p>
+          <p className="mb-4">
             If you disagree with our refund decision:
           </p>
           
-          <h3 className="text-xl font-semibold mb-3">Internal Review</h3>
           <ul className="list-disc pl-6 space-y-2">
-            <li>Request escalation to management</li>
-            <li>Provide additional documentation</li>
-            <li>Allow 5 business days for review</li>
-          </ul>
-
-          <h3 className="text-xl font-semibold mb-3 mt-4">External Options</h3>
-          <ul className="list-disc pl-6 space-y-2">
-            <li>File a dispute with your payment provider</li>
-            <li>Contact consumer protection agencies</li>
-            <li>Seek resolution through small claims court</li>
-            <li>Report to Better Business Bureau (if applicable)</li>
+            <li>You may request a review by our management team by replying to the decision email</li>
+            <li>Provide any additional evidence or documentation</li>
+            <li>Allow 5 business days for the review</li>
+            <li>If you believe our decision violates applicable consumer protection laws, you may contact your local consumer protection agency</li>
           </ul>
         </section>
 
         <section className="mb-8">
-          <h2 className="text-2xl font-semibold mb-4">8. Special Circumstances</h2>
-          
-          <h3 className="text-xl font-semibold mb-3">Promotional Offers</h3>
-          <p>
-            Products purchased with promotional discounts:
-          </p>
-          <ul className="list-disc pl-6 space-y-2">
-            <li>Refunded at the discounted price paid</li>
-            <li>May have different refund terms</li>
-            <li>Bundle deals refunded proportionally</li>
-          </ul>
-
-          <h3 className="text-xl font-semibold mb-3 mt-4">Enterprise Accounts</h3>
-          <p>
-            Business and enterprise customers may have:
-          </p>
-          <ul className="list-disc pl-6 space-y-2">
-            <li>Custom refund terms in their contracts</li>
-            <li>Service level agreement (SLA) credits</li>
-            <li>Different dispute resolution procedures</li>
-          </ul>
-
-          <h3 className="text-xl font-semibold mb-3 mt-4">Free Trials</h3>
-          <p>
-            Free trial conversions:
-          </p>
-          <ul className="list-disc pl-6 space-y-2">
-            <li>Full refund if charged before trial ends</li>
-            <li>Refund for accidental conversion within 48 hours</li>
-            <li>No refund after actively using paid features</li>
-          </ul>
-        </section>
-
-        <section className="mb-8">
-          <h2 className="text-2xl font-semibold mb-4">9. Fraudulent Refund Requests</h2>
-          <p>
-            We reserve the right to:
-          </p>
-          <ul className="list-disc pl-6 space-y-2">
-            <li>Deny refunds for suspected fraudulent activity</li>
-            <li>Suspend accounts with excessive refund requests</li>
-            <li>Report fraudulent behavior to authorities</li>
-            <li>Pursue legal action for chargebacks deemed fraudulent</li>
-          </ul>
-        </section>
-
-        <section className="mb-8">
-          <h2 className="text-2xl font-semibold mb-4">10. Policy Modifications</h2>
+          <h2 className="text-2xl font-semibold mb-4">8. Policy Modifications</h2>
           <p>
             We reserve the right to modify this refund policy at any time. Changes will be:
           </p>
-          <ul className="list-disc pl-6 space-y-2">
-            <li>Posted on this page with updated effective date</li>
+          <ul className="list-disc pl-6 space-y-2 mt-2">
+            <li>Posted on this page with an updated effective date</li>
             <li>Communicated via email for significant changes</li>
             <li>Applied to new purchases after the effective date</li>
-            <li>Honored under previous terms for existing purchases</li>
+            <li>Previous terms will be honored for purchases made before policy changes</li>
           </ul>
         </section>
 
         <section className="mb-8">
-          <h2 className="text-2xl font-semibold mb-4">11. Contact Information</h2>
+          <h2 className="text-2xl font-semibold mb-4">9. Contact Information</h2>
           <p>
             For refund requests and questions about this policy:
           </p>
           <ul className="list-none space-y-2 mt-4">
-            <li><strong>Support Email:</strong> [Support Email]</li>
-            <li><strong>Billing Disputes:</strong> [Billing Email]</li>
-            <li><strong>Response Time:</strong> 1-2 business days</li>
-            <li><strong>Business Hours:</strong> [Your Business Hours]</li>
-            <li><strong>Website:</strong> [Your Website]</li>
+            <li><strong>Support Email:</strong> support@abb.ai</li>
+            <li><strong>Response Time:</strong> 2 business days for initial response</li>
+            <li><strong>Website:</strong> https://abb.ai</li>
           </ul>
           
-          <p className="mt-6 p-4 bg-primary/10 rounded-lg">
-            <strong>Note:</strong> This refund policy is part of our commitment to customer satisfaction. We encourage you to contact us with any concerns before requesting a refund, as we may be able to resolve your issue quickly.
-          </p>
+          <div className="mt-6 p-4 bg-blue-50 dark:bg-blue-900/20 border border-blue-200 dark:border-blue-800 rounded-lg">
+            <p className="font-semibold mb-2">Important Reminder</p>
+            <p>
+              This refund policy is designed to protect both you and abb.ai. We only provide refunds for genuine system failures that prevent you from using the service you paid for. If you have concerns about the service, please contact our support team first - we may be able to resolve your issue without a refund.
+            </p>
+          </div>
         </section>
       </div>
     </div>

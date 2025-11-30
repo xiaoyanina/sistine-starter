@@ -9,6 +9,35 @@ import { TestimonialColumnContainer } from "./testimonial-column-container";
 import Image from "next/image";
 import { useTranslations } from 'next-intl';
 
+function TestimonialImage({ src, alt }: { src: string; alt: string }) {
+  const [imgSrc, setImgSrc] = useState(src);
+  const [hasError, setHasError] = useState(false);
+
+  return (
+    <div className="h-10 w-10 rounded-full bg-muted flex items-center justify-center overflow-hidden">
+      {!hasError ? (
+        <Image
+          src={imgSrc}
+          width={150}
+          height={150}
+          className="h-10 w-10 rounded-full object-cover"
+          alt={alt}
+          unoptimized
+          onError={() => {
+            setHasError(true);
+            // Fallback to a default avatar
+            setImgSrc(`https://i.pravatar.cc/150?u=${encodeURIComponent(alt)}`);
+          }}
+        />
+      ) : (
+        <div className="h-10 w-10 rounded-full bg-primary/20 flex items-center justify-center text-primary text-xs font-semibold">
+          {alt.charAt(0).toUpperCase()}
+        </div>
+      )}
+    </div>
+  );
+}
+
 export const Testimonials = () => {
   const t = useTranslations('testimonials');
   
@@ -67,13 +96,7 @@ function Testimonial({
     >
       <div className="flex flex-col items-start">
         <div className="flex gap-2">
-          <Image
-            src={src}
-            width={150}
-            height={150}
-            className="h-10 w-10 rounded-full"
-            alt={name}
-          />
+          <TestimonialImage src={src} alt={name} />
           <div>
             <h3 className="text-sm font-medium text-muted-foreground">
               {name}

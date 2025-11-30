@@ -1,9 +1,9 @@
 {
   "common": {
     "brand": {
-      "name": "SISTINE",
-      "tagline": "Sistine AI & Sistine Labs",
-      "copyright": "Copyright © 2025 Sistine AI & Sistine Labs",
+      "name": "ABB",
+      "tagline": "abb.ai - AI Video Generation Platform",
+      "copyright": "Copyright © 2025 abb.ai",
       "allRightsReserved": "All rights reserved"
     },
     "actions": {
@@ -62,18 +62,26 @@
     }
   },
   "hero": {
-    "badge": "⚡ The First Starter Built for Vibe Coding",
-    "title": "Vibe Code Your AI SaaS to Production",
-    "description": "No coding skills? Perfect. Sistine + AI coding assistants = Your SaaS idea live in hours. Just describe what you want. Ship what users love.",
+    "badge": "⚡ AI-Powered Video Content Generation Platform",
+    "title": "Generate Precise Video Content with Natural Language",
+    "description": "Empower users to generate precise video content through natural language. Simply describe your ideas, and abb.ai will create high-quality video content for you.",
     "cta": {
-      "primary": "View Docs",
-      "secondary": "Get Code"
+      "primary": "Try Now",
+      "secondary": "Learn More"
     }
   },
   "features": {
-    "title": "Everything You Need for Vibe Coding Success",
-    "subtitle": "Stop wasting time on boilerplate. Focus on describing your unique features while Sistine handles the foundation. Ship faster with AI.",
+    "title": "Core Highlights",
+    "subtitle": "abb.ai is committed to providing you with the most precise and highest quality video content generation experience",
     "items": {
+      "preciseRequirement": {
+        "title": "Precise Requirement Fulfillment",
+        "description": "Deeply understand your natural language descriptions, accurately capture every detail requirement, ensuring the generated video content fully meets your expectations."
+      },
+      "qualityLeading": {
+        "title": "Quality Leading",
+        "description": "Using advanced AI technology to generate high-quality video content with clear visuals and smooth, natural flow, meeting professional content creation needs."
+      },
       "aiOptimized": {
         "title": "Built for AI-Assisted Development",
         "description": "Perfectly structured for Cursor, Windsurf, and Claude Code. Every file, every component optimized for AI understanding and modification."
@@ -81,21 +89,13 @@
       "zeroPipeline": {
         "title": "Zero to Production Pipeline",
         "description": "Authentication, payments, database, deployment - all configured. Just prompt your AI assistant and watch your SaaS come to life."
-      },
-      "nonTechnical": {
-        "title": "Non-Technical Founder Friendly",
-        "description": "Don't know React from Rails? Doesn't matter. If you can describe your idea clearly, you can ship a SaaS product."
-      },
-      "productionGrade": {
-        "title": "Production-Grade from Day One",
-        "description": "Real users, real payments, real scale. Built on Next.js, PostgreSQL, and Creem - the same stack powering billion-dollar companies."
       }
     }
   },
   "pricing": {
     "title": "Pricing Plans",
     "subtitle": "Simple, transparent pricing that scales with your business",
-    "description": "This pricing section is built with Sistine Starter. Creem subscriptions, usage tracking, and billing portal included. Start free, upgrade when you need more power.",
+    "description": "abb.ai offers simple and transparent pricing plans. Built-in subscriptions, usage tracking, and billing portal. Start free, upgrade when you need more power.",
     "billing": {
       "monthly": "Monthly",
       "yearly": "Yearly"
@@ -215,11 +215,11 @@
   },
   "testimonials": {
     "title": "Success Stories from Vibe Coders",
-    "subtitle": "Real developers and non-technical founders sharing their experience building AI SaaS products with Sistine and Vibe Coding.",
+    "subtitle": "Real users sharing their experience generating high-quality video content with abb.ai.",
     "items": [
       {
         "name": "Manu Arora",
-        "quote": "I'm not a developer. I'm a marketer. But I shipped my AI SaaS in 3 days using Sistine + Cursor. Now making $5K MRR.",
+        "quote": "abb.ai has increased my video creation efficiency by 10x. Just describe what you want, and it generates professional-grade video content.",
         "designation": "Marketing Manager turned Founder"
       },
       {
@@ -229,17 +229,17 @@
       },
       {
         "name": "Alice Johnson",
-        "quote": "From idea to $10K MRR in 2 months. All vibes, no code. Sistine made it possible to compete with funded startups.",
+        "quote": "abb.ai accurately fulfills every requirement I have. The quality of generated videos exceeds expectations. This is the best AI video generation tool I've used.",
         "designation": "Serial Entrepreneur"
       },
       {
         "name": "Bob Smith",
-        "quote": "Built and launched 3 different AI SaaS products this quarter alone. Vibe Coding with Sistine is my secret weapon.",
+        "quote": "abb.ai's quality is truly leading. Whether it's visual clarity or content accuracy, it reaches professional standards.",
         "designation": "Indie Hacker"
       },
       {
         "name": "Cathy Lee",
-        "quote": "I describe features in plain English to Claude Code. Sistine handles the rest. Shipping has never been this fast.",
+        "quote": "Describe requirements in natural language, and abb.ai accurately understands and generates corresponding videos. Simple to use, stunning results.",
         "designation": "Product Manager"
       },
       {
@@ -334,7 +334,7 @@
   },
   "cta": {
     "title": "Ready to Ship Your AI SaaS?",
-    "description": "Join hundreds of developers who launched their SaaS products with Sistine and Vibe Coding.",
+    "description": "Join thousands of users who are creating high-quality video content with abb.ai.",
     "button": "Get Code"
   },
   "auth": {
@@ -420,7 +420,7 @@
   },
   "demo": {
     "badge": "Try Before You Buy",
-    "title": "Experience Sistine AI",
+      "title": "Experience abb.ai",
     "description": "Test our powerful AI features without signing up. Get 3 free trials to explore what we can do.",
     "limitReached": "You've reached the demo limit. Sign up to continue using our AI tools with full features!",
     "signUpNow": "Sign Up Now",
@@ -735,7 +735,7 @@
     "title": "Dashboard",
     "welcome": "Welcome back",
     "welcomeBonus": {
-      "title": "🎉 Welcome to Sistine!",
+      "title": "🎉 Welcome to abb.ai!",
       "message": "Congratulations on your successful registration! We've added 300 credits welcome bonus to your account.",
       "description": "Use these credits to try our AI chat, image generation, video generation, and more features.",
       "ctaButton": "Try Now",
@@ -893,8 +893,8 @@
     "subtitle": "We'd love to hear from you. Send us a message and we'll respond as soon as possible.",
     "description": "Please reach out to us and we will get back to you at the speed of light.",
     "testimonial": {
-      "title": "Sistine AI is used by thousands of users",
-      "description": "With lots of AI applications around, Sistine AI stands out with its state of the art AI capabilities."
+      "title": "abb.ai is used by thousands of users",
+      "description": "Among many AI video generation applications, abb.ai stands out with its precise requirement fulfillment and quality-leading advantages."
     },
     "form": {
       "nameLabel": "Full Name",
@@ -963,7 +963,7 @@
     ]
   },
   "footer": {
-    "tagline": "Transform your SaaS ideas into reality with the power of AI.",
+    "tagline": "Generate precise video content with natural language, making creativity easy to realize.",
     "product": {
       "title": "Product",
       "features": "Features",

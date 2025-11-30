@@ -15,29 +15,17 @@ export const Features = () => {
   const t = useTranslations('features');
   const features = [
     {
-      title: t('items.aiOptimized.title'),
-      description: t('items.aiOptimized.description'),
+      title: t('items.preciseRequirement.title'),
+      description: t('items.preciseRequirement.description'),
       skeleton: <SkeletonOne />,
       className:
-        "col-span-1 md:col-span-4 border-b border-r border-border",
+        "col-span-1 md:col-span-3 border-b border-r border-border",
     },
     {
-      title: t('items.zeroPipeline.title'),
-      description: t('items.zeroPipeline.description'),
+      title: t('items.qualityLeading.title'),
+      description: t('items.qualityLeading.description'),
       skeleton: <SkeletonTwo />,
-      className: "border-b col-span-1 md:col-span-2 border-border",
-    },
-    {
-      title: t('items.nonTechnical.title'),
-      description: t('items.nonTechnical.description'),
-      skeleton: <SkeletonThree />,
-      className: "col-span-1 md:col-span-3 border-r border-border",
-    },
-    {
-      title: t('items.productionGrade.title'),
-      description: t('items.productionGrade.description'),
-      skeleton: <SkeletonFour />,
-      className: "col-span-1 md:col-span-3",
+      className: "border-b col-span-1 md:col-span-3 border-border",
     },
   ];
   return (
